@@ -1,0 +1,18 @@
+name: Links
+
+on: [pull_request, push]
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Check codebase links
+        uses: lycheeverse/lychee-action@v2
+
+      - name: Comment broken links
+        uses: marocchino/sticky-pull-request-comment@v2
+        with:
+          path: lychee/out.md
