@@ -8,7 +8,7 @@ export const collections = {
     schema: ({ image }) =>
       z.object({
         name: z.string().min(3),
-        description: z.string().optional(),
+        description: z.string(),
         url: z.url().optional(),
         repo: z.url(),
         contributors: z
@@ -27,7 +27,7 @@ export const collections = {
     schema: ({ image }) =>
       z.object({
         title: z.string().min(3).max(30),
-        description: z.string().max(60).optional(),
+        description: z.string().max(60),
         date: z.iso.date(),
         cover: z
           .object({
