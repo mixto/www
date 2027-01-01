@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-source-sans: var(--font-source-sans);
+  --font-inter: var(--font-inter);
 }
 
 @layer base {

@@ -1,4 +1,5 @@
 ---
+import Pagination from '@components/ui/Pagination.astro'
 import Layout from '@layouts/Layout.astro'
 import type { GetStaticPaths } from 'astro'
 import type { CollectionEntry } from 'astro:content'
@@ -33,8 +34,5 @@ const { Content } = await render(note)
 
 <Layout title={note.data.title}>
   <Content />
-  <div class="flex items-start gap-3">
-    {prev && <a href={`/notes/${note.id}`}>{prev.data.title}</a>}
-    {next && <a href={`/notes/${note.id}`}>{next.data.title}</a>}
-  </div>
+  <Pagination {prev} {next} />
 </Layout>

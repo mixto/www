@@ -10,8 +10,8 @@ export default defineConfig({
   vite: { plugins: [tailwindcss()] },
   fonts: [
     {
-      cssVariable: '--font-source-sans',
-      name: 'Source Sans 3',
+      cssVariable: '--font-inter',
+      name: 'Inter',
       provider: fontProviders.google()
     }
   ]
